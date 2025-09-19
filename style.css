@@ -1,0 +1,132 @@
+body {
+  background-image: url(imag/okcomputer-backround.jpg);
+  background-attachment: fixed;
+}
+
+header {
+  background-color: black;
+  opacity: 80%;
+}
+
+.logo-radiohead {
+  height: 90px;
+  width: 90px;
+  padding-left: 30px;
+}
+
+.header-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 100px;
+}
+
+.texte-discographie {
+  text-decoration: none;
+  color: beige;
+}
+
+.zalando-sans-expanded {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 30x;
+  font-style: normal;
+}
+
+.nav-links {
+  display: flex;
+  gap: 60px;
+}
+
+.Radiohead-group-div {
+  margin: 60px;
+}
+
+.radiohead-group-img {
+  height: 400px;
+  border: 10px solid rgb(34, 34, 44);
+}
+
+.para-flex {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.text-div {
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+  background-color: white;
+}
+
+.titre-radiohead {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 28px;
+  font-weight: bold;
+  color: rgb(0, 0, 0);
+}
+
+.inrainbow-div {
+  background-color: black;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  gap: 40px;
+  margin: 50px;
+}
+
+.inrainbow-albumcover {
+  height: 400px;
+}
+
+.inrainbow-text {
+  color: white;
+  font-size: 20px;
+}
+
+.inrainbow-div {
+  background-color: black;
+  border-radius: 20px;
+  display: flex;
+  gap: 40px;
+  padding: 30px;
+  color: white;
+  margin: 50px;
+}
+
+.tracklist-liste {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.tracklist li {
+  margin-bottom: 5px;
+}
+
+.engra {
+  font-weight: bold;
+}
+
+.img-grp-mbr {
+  width: 300px;
+  height: 300px;
+  display: flex;
+  border-radius: 20px;
+  border-color: black;
+  border: 2px solid;
+  pointer-events: none;
+}
+
+.flex-img-person {
+  margin: 100px;
+  gap: 10px;
+  display: flex;
+}
+
+.para-desc-prsn {
+  background-color: white;
+  font-size: 20px;
+}
+
